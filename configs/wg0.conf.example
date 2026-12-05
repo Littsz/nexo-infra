@@ -1,0 +1,20 @@
+# EJEMPLO con marcadores. NUNCA guardar llaves reales en Git.
+# --- Servidor (/etc/wireguard/wg0.conf, chmod 600) ---
+[Interface]
+Address = 10.8.0.1/24
+ListenPort = 51820
+PrivateKey = <CLAVE_PRIVADA_SERVIDOR>
+
+[Peer]
+PublicKey = <CLAVE_PUBLICA_CLIENTE>
+AllowedIPs = 10.8.0.2/32
+
+# --- Cliente propuesto (se genera en el equipo del cliente) ---
+# [Interface]
+# Address = 10.8.0.2/24
+# PrivateKey = <CLAVE_PRIVADA_CLIENTE>
+# [Peer]
+# PublicKey = <CLAVE_PUBLICA_SERVIDOR>
+# Endpoint = <IP_O_DOMINIO_DEL_SERVIDOR>:51820
+# AllowedIPs = 10.8.0.0/24, 192.168.56.0/24
+# PersistentKeepalive = 25

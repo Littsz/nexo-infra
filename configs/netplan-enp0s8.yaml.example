@@ -1,0 +1,7 @@
+# Fragmento para /etc/netplan/*.yaml (chmod 600). Probar con: sudo netplan try
+network:
+  version: 2
+  ethernets:
+    enp0s8:
+      dhcp4: false
+      addresses: [192.168.56.10/24]

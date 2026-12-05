@@ -1,0 +1,8 @@
+-- Reemplazar <...> por contrasenas propias (no subir con valores reales)
+CREATE USER 'nexo_admin'@'localhost'   IDENTIFIED BY '<PW_ADMIN>';
+CREATE USER 'nexo_app'@'localhost'     IDENTIFIED BY '<PW_APP>';
+CREATE USER 'nexo_lectura'@'localhost' IDENTIFIED BY '<PW_LECTURA>';
+GRANT ALL PRIVILEGES ON nexo_db.* TO 'nexo_admin'@'localhost';
+GRANT SELECT, INSERT, UPDATE ON nexo_db.* TO 'nexo_app'@'localhost';
+GRANT SELECT ON nexo_db.* TO 'nexo_lectura'@'localhost';
+FLUSH PRIVILEGES;

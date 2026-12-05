@@ -1,0 +1,5 @@
+# /etc/nexo/db.ini (root:www-data, modo 640). Crear con read -s; NO subir el real.
+host=localhost
+db=nexo_db
+user=nexo_lectura
+pass=<CONTRASENA_NEXO_LECTURA>

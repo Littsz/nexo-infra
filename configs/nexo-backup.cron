@@ -1,0 +1,2 @@
+# Copiar a /etc/cron.d/nexo-backup (respaldo diario a las 2:00)
+0 2 * * * root /usr/local/sbin/nexo-backup.sh >> /var/log/nexo-backup.log 2>&1

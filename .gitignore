@@ -1,0 +1,12 @@
+# Secretos y datos sensibles: nunca versionar
+*.key
+*.pem
+*.crt
+.env
+*.env
+db.ini
+users.sql
+wg0.conf
+*.sql.gz
+*.tar.gz
+sha256_*.txt

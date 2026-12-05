@@ -1,0 +1,24 @@
+# Agregar al final de /etc/samba/smb.conf  (y en [global]:  smb ports = 445)
+[publico]
+   comment = Documentos publicos de NexoComercial
+   path = /srv/nexo/publico
+   valid users = @ti @ventas @gerencia
+   write list = @ti
+   create mask = 0664
+   directory mask = 02775
+
+[ventas]
+   comment = Area de Ventas
+   path = /srv/nexo/ventas
+   valid users = @ventas
+   read only = no
+   create mask = 0660
+   directory mask = 02770
+
+[gerencia]
+   comment = Area de Gerencia
+   path = /srv/nexo/gerencia
+   valid users = @gerencia
+   read only = no
+   create mask = 0660
+   directory mask = 02770
